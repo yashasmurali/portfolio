@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <div class="nav-shell">
+        <a class="logo" href="#top">YM</a>
+        <nav class="nav-links" id="navLinks">
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span class="toggle-icon" aria-hidden="true">O</span>
+          </button>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="hero-content">
+          <p class="eyebrow">Hello, I am</p>
+          <h1 class="text-anim jitter-text">Yashas Murali</h1>
+          <p class="tagline text-anim delay-1">Java Full Stack learner focused on UI/UX and end-to-end development.</p>
+          <p class="subtag text-anim delay-2">Pursuing 3rd year BE in CS and BS at Maharaja Institute of Technology, Mysore.</p>
+          <div class="cta-group">
+            <a class="btn primary" href="https://github.com/yashasmurali" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/yashas-murali-00a647320?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a class="btn outline" href="#projects">View Work</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="avatar-wrap" aria-hidden="true">
+              <img class="avatar" src="New folder/profile.png" alt="Portrait of Yashas Murali" />
+            </div>
+            <div class="profile-meta">
+              <h3>Yashas Murali</h3>
+              <p class="profile-skill">Java Full Stack · UI/UX</p>
+              <span class="profile-status">Open to Work</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-header">
+          <h2 class="text-anim">Skills</h2>
+          <p>Growing in Java full stack development with a strong UI/UX focus.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal>
+            <div class="icon">FS</div>
+            <h3>Java Full Stack</h3>
+            <p>Java, Spring Boot, REST APIs, SQL.</p>
+          </article>
+          <article class="skill-card" data-reveal>
+            <div class="icon">UX</div>
+            <h3>UI/UX</h3>
+            <p>Wireframes, responsive layouts, usability.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section projects" id="projects">
+        <div class="section-header">
+          <h2 class="text-anim">Projects</h2>
+          <p>Featured work with quick context and deeper dives on click.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-project="0" data-reveal>
+            <h3>Library Management System</h3>
+            <p>Library management app with catalog, member, and lending workflows.</p>
+            <div class="project-links">
+              <a href="https://github.com/yashasmurali/Library-management" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+            <button class="more">View details</button>
+          </article>
+          <article class="project-card" data-project="1" data-reveal>
+            <h3>Hostel Management System</h3>
+            <p>System for managing hostel rooms, residents, and fees.</p>
+            <div class="project-links">
+              <a href="https://github.com/yashasmurali/hostel-management-system.git" target="_blank" rel="noreferrer">GitHub</a>
+            </div>
+            <button class="more">View details</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact">
+        <div class="section-header">
+          <h2 class="text-anim">Contact</h2>
+          <p>Have a project in mind? Let us build it together.</p>
+        </div>
+        <div class="contact-grid">
+          <form class="contact-form" data-reveal>
+            <label>
+              Name
+              <input type="text" placeholder="Your name" />
+            </label>
+            <label>
+              Email
+              <input type="email" placeholder="you@example.com" />
+            </label>
+            <label>
+              Message
+              <textarea rows="5" placeholder="Tell me about your idea"></textarea>
+            </label>
+            <button class="btn primary" type="submit">Send Message</button>
+          </form>
+          <div class="contact-info" data-reveal>
+            <h3>Direct</h3>
+            <p>Email: yashasmurali24@gmail.com</p>
+            <p>LinkedIn: linkedin.com/in/yashas-murali-00a647320</p>
+            <p>GitHub: github.com/yashasmurali</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Yashas Murali. Crafted with care.</p>
+    </footer>
+
+    <div class="modal" id="projectModal" aria-hidden="true">
+      <div class="modal-content">
+        <button class="close" id="closeModal" aria-label="Close modal">×</button>
+        <h3 id="modalTitle"></h3>
+        <p id="modalDescription"></p>
+        <ul id="modalHighlights"></ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
